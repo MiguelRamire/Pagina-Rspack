@@ -1,4 +1,4 @@
-# taller1ppe---copia
+# Taller2ppe - Pagina-Con-Rspack
 
 **Versión:** 1.0.0
 
@@ -85,10 +85,10 @@ Para más detalle sobre la estructura de configuración y las opciones disponibl
 ## Optimización para producción
 Recomendaciones prácticas:
 
-- Usar `@rspack/plugin-minify` o la configuración `output.minify` para minificar JS/CSS en producción. citeturn0search4turn0search3
-- Minificar HTML con `html-rspack-plugin` o `rsbuild-plugin-html-minifier-terser`. citeturn0search15turn0search0
-- Comprimir/optimizar imágenes con plugins o loaders (por ejemplo, `image-minimizer-webpack-plugin` o plugins que usen `@napi-rs/image`/SVGO). citeturn0search2turn0search6
-- Si se requiere ofuscación, puede evaluar `javascript-obfuscator` como paso adicional post-build; tenga en cuenta las implicaciones y compatibilidad. citeturn0search14
+- Usar `@rspack/plugin-minify` o la configuración `output.minify` para minificar JS/CSS en producción.
+- Minificar HTML con `html-rspack-plugin` o `rsbuild-plugin-html-minifier-terser`.
+- Comprimir/optimizar imágenes con plugins o loaders (por ejemplo, `image-minimizer-webpack-plugin` o plugins que usen `@napi-rs/image`/SVGO).
+- Si se requiere ofuscación, puede evaluar `javascript-obfuscator` como paso adicional post-build; tenga en cuenta las implicaciones y compatibilidad.
 
 ## Cómo ejecutar
 **Desarrollo** (con servidor de desarrollo):
@@ -125,13 +125,13 @@ Pagina-Con-Rspack/
 ```
 
 ## Referencias y recursos
-- RSPack — sitio oficial. citeturn0search10
-- Guía de configuración de RSPack. citeturn0search1
-- `@rspack/plugin-minify` (npm). citeturn0search4
-- `html-rspack-plugin` (GitHub). citeturn0search15
-- `rsbuild-plugin-image-compress` (GitHub). citeturn0search2
-- Terser (minificador). citeturn0search11
-- `javascript-obfuscator` (GitHub). citeturn0search14
+- RSPack — sitio oficial. https://rspack.rs
+- Guía de configuración de RSPack. https://v0.rspack.dev/config
+- `@rspack/plugin-minify` (npm). https://v0.rspack.dev/config
+- `html-rspack-plugin` (GitHub). https://github.com/rspack-contrib/html-rspack-plugin
+- `rsbuild-plugin-image-compress` (GitHub). https://github.com/rspack-contrib/rsbuild-plugin-image-compress.git
+- Terser (minificador). https://terser.org/docs/api-reference/?utm_source=chatgpt.com
+- `javascript-obfuscator` (GitHub). https://github.com/javascript-obfuscator/javascript-obfuscator.git
 
 ---
 
